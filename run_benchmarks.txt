@@ -1,0 +1,6 @@
+# Execute este comando no terminal dentro da pasta do projeto:
+
+# Este script roda o benchmark 10 vezes e gera um arquivo xlsx com as médias.
+# O resultado será salvo em benchmark_results.xlsx
+
+go run benchmark_runner.go
